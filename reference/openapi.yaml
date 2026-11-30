@@ -9,16 +9,4 @@ servers:
         default: 10.0.0.1
 tags:
   - name: Local Control API
-paths:
-  /audio:
-    get:
-      summary: Get audio settings
-      description: |-
-        Allows clients to get device audio settings.
-
-        Minimum role required: `general`
-      tags:
-        - Local Control API
-      responses:
-        '200':
-          description: OK
+paths: {}
